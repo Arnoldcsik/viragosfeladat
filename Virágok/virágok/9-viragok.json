@@ -1,0 +1,10 @@
+{
+  "flowers": [
+    {"id": 1, "name": "Vörös rózsa", "photo": "https://picsum.photos/seed/flower1/400/300", "type": "cut", "price": 990, "stock": 40, "colors": ["piros"], "fragrant": true, "description": "Klasszikus, hosszú szárú vágott rózsa, szálanként."},
+    {"id": 2, "name": "Lepkeorchidea", "photo": "https://picsum.photos/seed/flower2/400/300", "type": "potted", "price": 6490, "stock": 3, "colors": ["fehér", "lila"], "fragrant": false, "description": "Hónapokig virágzó, könnyen gondozható cserepes orchidea."},
+    {"id": 3, "name": "Tulipán", "photo": "https://picsum.photos/seed/flower3/400/300", "type": "cut", "price": 590, "stock": 0, "colors": ["sárga", "piros", "rózsaszín"], "fragrant": false, "description": "Tavaszi kedvenc, csokorba kötve is kérhető."},
+    {"id": 4, "name": "Levendula", "photo": "https://picsum.photos/seed/flower4/400/300", "type": "potted", "price": 2490, "stock": 12, "colors": ["lila"], "fragrant": true},
+    {"id": 5, "name": "Napraforgó", "photo": "https://picsum.photos/seed/flower5/400/300", "type": "cut", "price": 790, "stock": 5, "colors": ["sárga"], "fragrant": false, "description": "Nagy fejű, vidám nyári virág."},
+    {"id": 6, "name": "Kaktusz", "photo": "https://picsum.photos/seed/flower6/400/300", "type": "potted", "price": 1290, "stock": 8, "colors": [], "fragrant": false, "description": "Kevés vizet igényel, napos ablakpárkányra való."}
+  ]
+}
